@@ -1,4 +1,3 @@
-# assignment1
 # Assignment 1 – Go Basics
 
 ## How to run
