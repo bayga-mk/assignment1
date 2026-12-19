@@ -9,8 +9,8 @@ import (
 )
 
 type Transaction struct {
-	Type          string
-	Amount        float64
+	Type         string
+	Amount       float64
 	BalanceAfter float64
 }
 
